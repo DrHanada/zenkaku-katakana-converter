@@ -1,0 +1,2 @@
+# zenkaku-katakana-converter
+全角カタカナを半角カタカナへ変換し、クリップボードへ自動コピーするTkinterデスクトップツール
