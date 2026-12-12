@@ -1,0 +1,10 @@
+[project]
+name = "zenkaku-katakana-converter"
+version = "0.1.0"
+description = "全角カタカナを半角カタカナへ変換するTkinterデスクトップツール"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+  { name = "DrHanada" }
+]
